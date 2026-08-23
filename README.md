@@ -3,6 +3,7 @@
 An end-to-end generative AI monitoring and safety auditing system built using the **Reactor SDK (`reactor/helios` world model)**, **FastAPI**, **OpenCV**, and Python. 
 
 This project simulates an automated industrial warehouse environment in real-time, intercepts raw frame arrays in-memory, and executes concurrent computer vision checks to trigger safety and hazard alerts instantly.
+* **🎬 Video Demonstration:** [Watch the Technical Demo](https://youtu.be/QI2QIqxWNDY)
 
 ---
 
