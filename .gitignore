@@ -1,0 +1,11 @@
+# Environment variables / secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Local static or output files
+*.html
+*.jpg
+*.png
